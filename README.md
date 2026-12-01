@@ -6,7 +6,7 @@ Laboratorio virtuale di **quadri elettrici** per la scuola: si montano gli appar
 
 **Sito: https://gisquarecircuiti.github.io/GiSquareQuadriElettrici/**
 
-Si può anche scaricare la pagina del programma (`app/index.html`) e aprirla con un doppio clic: funziona anche senza Internet. Dal browser si installa anche come app.
+Si può anche installare come app dal browser (icona «Installa» nella barra dell’indirizzo): si apre in una finestra sua e funziona anche senza Internet.
 
 ## Cosa si fa
 
