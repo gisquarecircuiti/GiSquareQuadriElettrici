@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "GiSquare Quadri Elettrici",
+  "short_name": "GiSquare Quadri",
+  "description": "Simulatore didattico di quadri elettrici: componenti, montaggio su guida DIN, cablaggio in morsettiera e collaudo.",
+  "lang": "it",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12161c",
+  "theme_color": "#16345f",
+  "icons": [
+    { "src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone/icona-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "file_handlers": [
+    { "action": "./index.html", "accept": { "application/x-gisquare-quadri": [".gqe"] } }
+  ],
+  "launch_handler": { "client_mode": "focus-existing" }
+}
