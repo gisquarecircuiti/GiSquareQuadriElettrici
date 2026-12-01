@@ -13,7 +13,8 @@ Si può anche scaricare la pagina del programma (`app/index.html`) e aprirla con
 - **Fronte del quadro** con guide DIN su più file, ingombri reali in moduli, pettini, morsettiera numerata; quadri e sottoquadri; carpenteria da parete, da incasso o da pavimento.
 - **Apparecchi**: magnetotermici, differenziali, scatolati, fusibili gG e aM, scaricatori, sezionatori, salvamotori, contattori con bobina a 24 o 230 V, relè termici, relè ausiliari e passo-passo, temporizzatori, interruttori orari e crepuscolari, selettori, pulsanti, spie, strumenti, prese e alimentatori.
 - **Collaudo** di tutto l'impianto, anche trifase: interventi termici, magnetici e differenziali, motori con corrente di spunto, inversione di marcia e avviamento stella-triangolo, diagnosi dei circuiti non alimentati.
-- **Schemi** unifilare (simboli CEI EN 60617) e funzionale, ricavati dai collegamenti.
+- **Schemi** unifilare come nelle tavole di progetto (tabella utenza, protezioni e linea), funzionale dei circuiti ausiliari e **schema a blocchi** dei quadri con le linee di collegamento, ricavati dai collegamenti.
+- **Cavi** FS17, FG17, FG16OR16, FG16OM16 o personalizzati, con portata secondo isolante, anime e posa.
 - **Calcoli e verifiche**: cortocircuito, potere d'interruzione, Ib ≤ In ≤ Iz, caduta di tensione, selettività, verifica termica; scelta automatica di protezioni e cavi.
 - **Documenti**: distinta materiali, preventivo con manodopera e listino personale, tabella dei collegamenti, targhette e marcafili, bozze delle dichiarazioni di conformità (D.M. 37/2008 e CEI EN 61439).
 - **7 esempi pronti** e file `.gqe` per salvare e riaprire i progetti.

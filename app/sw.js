@@ -1,6 +1,6 @@
 // GiSquare Quadri Elettrici — copia dell'app nel browser per l'uso senza Internet.
 // I file del programma restano sul dispositivo; nessun dato viene inviato all'autore.
-const CACHE = 'gisquare-quadri-0.8.0-mx4eyxkz';
+const CACHE = 'gisquare-quadri-0.9.0-mx4g5cfg';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icone/icona-192.png', 'icone/icona-512.png', 'icone/icona-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
